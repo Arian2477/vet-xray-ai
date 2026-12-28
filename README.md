@@ -1,5 +1,7 @@
 # 🩻 Vet X-Ray AI: Multi-Label Detection of Thoracic Findings in Dogs and Cats
 
+> **Newer version:** [VetXRay](https://github.com/Arian2477/vetxray) rebuilds this project with an out-of-scope image gate, a 9-model comparison and an [in-browser demo](https://arian2477.github.io/vetxray/).
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-transformers-FFD21E?logo=huggingface&logoColor=black)
@@ -70,3 +72,7 @@ This work uses the **VetXRay** veterinary thoracic radiograph dataset ([Zenodo, 
 The original authors are listed on the Zenodo record. The images in `figures/` are processed derivatives. The original authors do not endorse this work.
 
 > ⚠️ This is a research project. It is **not** a medical device and must not be used for clinical decisions.
+
+## 📄 License
+
+Code: [MIT](LICENSE). The radiographs and labels belong to the VetXRay dataset (University of Padua), released under CC BY 4.0: [doi:10.5281/zenodo.19051776](https://doi.org/10.5281/zenodo.19051776).
